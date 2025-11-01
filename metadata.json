@@ -1,0 +1,7 @@
+{
+  "name": "Inspire Business Academy AI Chatbot",
+  "description": "A standalone hybrid AI chatbot powered by Gemini 2.5 Pro. It serves as an assistant for the Inspire Business Academy, answering user queries based on a custom knowledge base and general reasoning.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
